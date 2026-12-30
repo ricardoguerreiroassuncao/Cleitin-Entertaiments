@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#081426">
+  <meta name="description" content="Cleitin Entertaiments — jogos para Android.">
+  <title>Cleitin Entertaiments | Jogos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Cleitin Entertaiments - início">
+      <span class="brand-mark">CE</span>
+      <span><strong>CLEITIN</strong><small>ENTERTAIMENTS</small></span>
+    </a>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#jogos">Jogos</a>
+      <a href="#sobre">Sobre</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">ESTÚDIO INDEPENDENTE</p>
+        <h1>SEU PRÓXIMO<br><span>JOGO COMEÇA AQUI.</span></h1>
+        <p class="hero-text">Explore nossos projetos, conheça novos mundos e acompanhe os próximos lançamentos da Cleitin Entertaiments.</p>
+        <a class="primary-btn" href="#jogos">EXPLORAR JOGOS <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="art-panel"><span>CE</span><small>GAMES / ANDROID</small></div>
+      </div>
+    </section>
+
+    <section class="games-section" id="jogos">
+      <div class="section-heading">
+        <div><p class="eyebrow">NOSSO CATÁLOGO</p><h2>Jogos disponíveis</h2></div>
+        <span class="catalog-count" id="game-count">0 JOGOS</span>
+      </div>
+      <div class="games-grid" id="games-grid"></div>
+      <p class="empty-state" id="empty-state">Os primeiros jogos serão publicados aqui em breve.</p>
+    </section>
+
+    <section class="about" id="sobre">
+      <p class="eyebrow">QUEM SOMOS</p>
+      <h2>Construindo experiências.</h2>
+      <p>A Cleitin Entertaiments é um estúdio independente dedicado à criação e publicação de jogos. Este é o nosso portal oficial de lançamentos para Android.</p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#inicio"><span class="brand-mark">CE</span><span><strong>CLEITIN</strong><small>ENTERTAIMENTS</small></span></a>
+    <p>© <span id="year"></span> Cleitin Entertaiments. Todos os direitos reservados.</p>
+  </footer>
+  <script src="games.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
