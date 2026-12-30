@@ -1,5 +1,5 @@
 
-const GAMES = [
+window.GAMES = [
   {
     title: "Redenção Azul",
     description: "Primeiro jogo publicado pela Cleitin Entertaiments.",
